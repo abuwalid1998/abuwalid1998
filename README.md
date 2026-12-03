@@ -318,24 +318,43 @@ class AmjadKhaliliah:
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=abuwalid1998&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abuwalid1998&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/0-profile-details.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/0-profile-details.svg"/>
+    <img src="profile-summary-card-output/github/0-profile-details.svg" alt="Contributions and profile overview" width="100%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abuwalid1998&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/3-stats.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/3-stats.svg"/>
+    <img src="profile-summary-card-output/github/3-stats.svg" alt="GitHub statistics" width="49%"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/4-productive-time.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/4-productive-time.svg"/>
+    <img src="profile-summary-card-output/github/4-productive-time.svg" alt="Commits by time of day" width="49%"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abuwalid1998&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/1-repos-per-language.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/1-repos-per-language.svg"/>
+    <img src="profile-summary-card-output/github/1-repos-per-language.svg" alt="Repositories per language" width="49%"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-summary-card-output/github_dark/2-most-commit-language.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="profile-summary-card-output/github/2-most-commit-language.svg"/>
+    <img src="profile-summary-card-output/github/2-most-commit-language.svg" alt="Commits per language" width="49%"/>
+  </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abuwalid1998&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trophies"/></a>
-</p>
+<p align="center"><sub>Cards are generated daily from my public GitHub activity by a GitHub Action in this repository.</sub></p>
 
 ---
 

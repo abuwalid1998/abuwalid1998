@@ -1,0 +1,30 @@
+name: Profile Summary Cards
+
+# Generates the GitHub stats cards shown in README.md and commits them to
+# profile-summary-card-output/. Runs daily, on demand, and whenever the
+# README or this workflow changes on main.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/profile-summary-cards.yml
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Hebron
+          NAME: Amjad Khaliliah
